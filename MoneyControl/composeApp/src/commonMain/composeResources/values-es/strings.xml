@@ -1,0 +1,7 @@
+<resources>
+    <string name="welcome_title">Bienvenido</string>
+    <string name="welcome_subtitle">Toma el control de tus finanzas y alcanza tus metas económicas.</string>
+    <string name="register">Registrarse</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="continue_with">O continúa con</string>
+</resources>

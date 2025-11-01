@@ -1,0 +1,7 @@
+<resources>
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_subtitle">Take control of your finances and reach your goals.</string>
+    <string name="register">Sign up</string>
+    <string name="login">Log in</string>
+    <string name="continue_with">Or continue with</string>
+</resources>
